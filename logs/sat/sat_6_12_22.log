@@ -1,0 +1,9 @@
+C_6+C_12 L=22 |Aut|=384 orbits(nonzero)=7
+orbit rep (0, 1) ord 12 size 32 -> UNSAT 243.7s 
+orbit rep (0, 2) ord 6 size 8 -> UNSAT 179.3s 
+orbit rep (0, 3) ord 4 size 4 -> UNSAT 202.3s 
+orbit rep (0, 4) ord 3 size 8 -> UNSAT 188.7s 
+orbit rep (0, 6) ord 2 size 1 -> UNSAT 17.7s 
+orbit rep (1, 0) ord 6 size 16 -> UNSAT 423.7s 
+orbit rep (3, 0) ord 2 size 2 -> UNSAT 13.6s 
+RESULT UNSAT (no tiny-free sequence of length 22)

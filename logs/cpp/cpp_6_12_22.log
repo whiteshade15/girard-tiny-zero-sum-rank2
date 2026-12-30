@@ -1,0 +1,13 @@
+C_6+C_12 L=22 |Aut|=384 sym=1 #max-element-cases=7
+max element (0,1) ord 12 : UNSAT  nodes=26875007  t=14.7s
+max element (0,2) ord 6 : UNSAT  nodes=24809267  t=29.3s
+max element (0,3) ord 4 : UNSAT  nodes=30725457  t=49.6s
+max element (0,4) ord 3 : UNSAT  nodes=27962862  t=68.0s
+max element (0,6) ord 2 : UNSAT  nodes=5019546  t=71.5s
+max element (1,0) ord 6 : UNSAT  nodes=33857739  t=91.4s
+max element (3,0) ord 2 : UNSAT  nodes=5783983  t=95.9s
+RESULT UNSAT
+
+real	1m35.885s
+user	1m35.575s
+sys	0m0.000s

@@ -1,0 +1,40 @@
+C_2+C_6 L=8 |Aut|=12 sym=1 #max-element-cases=3
+RESULT UNSAT
+witness: (0,1)^5 (1,0)^1 (1,1)^1  length 7
+RESULT SAT
+C_2+C_6 L=8 |Aut|=12 sym=0 #max-element-cases=11
+RESULT UNSAT
+witness: (0,1)^5 (1,0)^1 (1,1)^1  length 7
+RESULT SAT
+C_3+C_3 L=7 |Aut|=48 sym=1 #max-element-cases=1
+RESULT UNSAT
+witness: (0,1)^2 (1,0)^2 (1,1)^2  length 6
+RESULT SAT
+C_3+C_3 L=7 |Aut|=48 sym=0 #max-element-cases=8
+RESULT UNSAT
+witness: (0,1)^2 (1,0)^2 (1,1)^2  length 6
+RESULT SAT
+C_3+C_6 L=10 |Aut|=48 sym=1 #max-element-cases=3
+RESULT UNSAT
+witness: (0,1)^5 (1,0)^2 (1,1)^2  length 9
+RESULT SAT
+C_3+C_6 L=10 |Aut|=48 sym=0 #max-element-cases=17
+RESULT UNSAT
+witness: (0,1)^5 (1,0)^2 (1,1)^2  length 9
+RESULT SAT
+C_4+C_4 L=10 |Aut|=96 sym=1 #max-element-cases=2
+RESULT UNSAT
+witness: (0,1)^3 (1,0)^3 (1,1)^3  length 9
+RESULT SAT
+C_4+C_4 L=10 |Aut|=96 sym=0 #max-element-cases=15
+RESULT UNSAT
+witness: (0,1)^3 (1,0)^3 (1,1)^3  length 9
+RESULT SAT
+C_2+C_8 L=10 |Aut|=16 sym=1 #max-element-cases=5
+RESULT UNSAT
+witness: (0,1)^7 (1,0)^1 (1,1)^1  length 9
+RESULT SAT
+C_2+C_8 L=10 |Aut|=16 sym=0 #max-element-cases=15
+RESULT UNSAT
+witness: (0,1)^7 (1,0)^1 (1,1)^1  length 9
+RESULT SAT

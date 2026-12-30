@@ -1,0 +1,53 @@
+C_4+C_12 L=18 |Aut|=192 sym=0 #max-element-cases=47
+max element (0,1) ord 12 : UNSAT  nodes=549788  t=0.2s
+max element (0,2) ord 6 : UNSAT  nodes=414754  t=0.4s
+max element (0,3) ord 4 : UNSAT  nodes=529793  t=0.6s
+max element (0,4) ord 3 : UNSAT  nodes=348387  t=0.8s
+max element (0,5) ord 12 : UNSAT  nodes=534448  t=1.0s
+max element (0,6) ord 2 : UNSAT  nodes=87074  t=1.1s
+max element (0,7) ord 12 : UNSAT  nodes=527412  t=1.3s
+max element (0,8) ord 3 : UNSAT  nodes=353227  t=1.4s
+max element (0,9) ord 4 : UNSAT  nodes=529755  t=1.7s
+max element (0,10) ord 6 : UNSAT  nodes=424386  t=1.8s
+max element (0,11) ord 12 : UNSAT  nodes=546336  t=2.0s
+max element (1,0) ord 4 : UNSAT  nodes=600000  t=2.3s
+max element (1,1) ord 12 : UNSAT  nodes=550906  t=2.6s
+max element (1,2) ord 12 : UNSAT  nodes=540595  t=2.8s
+max element (1,3) ord 4 : UNSAT  nodes=618700  t=3.1s
+max element (1,4) ord 12 : UNSAT  nodes=536500  t=3.3s
+max element (1,5) ord 12 : UNSAT  nodes=543322  t=3.6s
+max element (1,6) ord 4 : UNSAT  nodes=596353  t=3.9s
+max element (1,7) ord 12 : UNSAT  nodes=555725  t=4.1s
+max element (1,8) ord 12 : UNSAT  nodes=542073  t=4.4s
+max element (1,9) ord 4 : UNSAT  nodes=613200  t=4.7s
+max element (1,10) ord 12 : UNSAT  nodes=542121  t=4.9s
+max element (1,11) ord 12 : UNSAT  nodes=548528  t=5.2s
+max element (2,0) ord 2 : UNSAT  nodes=99948  t=5.2s
+max element (2,1) ord 12 : UNSAT  nodes=609676  t=5.5s
+max element (2,2) ord 6 : UNSAT  nodes=457230  t=5.8s
+max element (2,3) ord 4 : UNSAT  nodes=622149  t=6.1s
+max element (2,4) ord 6 : UNSAT  nodes=460122  t=6.3s
+max element (2,5) ord 12 : UNSAT  nodes=608335  t=6.6s
+max element (2,6) ord 2 : UNSAT  nodes=110012  t=6.7s
+max element (2,7) ord 12 : UNSAT  nodes=611583  t=7.0s
+max element (2,8) ord 6 : UNSAT  nodes=454160  t=7.3s
+max element (2,9) ord 4 : UNSAT  nodes=622157  t=7.6s
+max element (2,10) ord 6 : UNSAT  nodes=464022  t=7.8s
+max element (2,11) ord 12 : UNSAT  nodes=613155  t=8.2s
+max element (3,0) ord 4 : UNSAT  nodes=626715  t=8.5s
+max element (3,1) ord 12 : UNSAT  nodes=593263  t=8.8s
+max element (3,2) ord 12 : UNSAT  nodes=585159  t=9.1s
+max element (3,3) ord 4 : UNSAT  nodes=663058  t=9.5s
+max element (3,4) ord 12 : UNSAT  nodes=569698  t=9.8s
+max element (3,5) ord 12 : UNSAT  nodes=576192  t=10.1s
+max element (3,6) ord 4 : UNSAT  nodes=634738  t=10.5s
+max element (3,7) ord 12 : UNSAT  nodes=578561  t=10.8s
+max element (3,8) ord 12 : UNSAT  nodes=589372  t=11.1s
+max element (3,9) ord 4 : UNSAT  nodes=661175  t=11.5s
+max element (3,10) ord 12 : UNSAT  nodes=565713  t=11.8s
+max element (3,11) ord 12 : UNSAT  nodes=563480  t=12.1s
+RESULT UNSAT
+
+real	0m12.089s
+user	0m12.048s
+sys	0m0.000s

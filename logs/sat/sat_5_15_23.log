@@ -1,0 +1,5 @@
+C_5+C_15 L=23 |Aut|=960 orbits(nonzero)=3
+orbit rep (0, 1) ord 15 size 48 -> UNSAT 1114.5s 
+orbit rep (0, 3) ord 5 size 24 -> UNSAT 1262.7s 
+orbit rep (0, 5) ord 3 size 2 -> UNSAT 581.4s 
+RESULT UNSAT (no tiny-free sequence of length 23)

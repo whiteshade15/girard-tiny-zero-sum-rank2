@@ -1,0 +1,7 @@
+C_4+C_20 L=26 |Aut|=384 sym=1 #max-element-cases=5
+max element (0,1) ord 20 : UNSAT  nodes=35038471  t=24.1s
+max element (0,2) ord 10 : UNSAT  nodes=26596925  t=41.3s
+max element (0,4) ord 5 : UNSAT  nodes=25389530  t=57.1s
+max element (0,5) ord 4 : UNSAT  nodes=29531629  t=80.2s
+max element (0,10) ord 2 : UNSAT  nodes=5207756  t=84.7s
+RESULT UNSAT

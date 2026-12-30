@@ -1,0 +1,7 @@
+C_4+C_20 L=26 |Aut|=384 orbits(nonzero)=5
+orbit rep (0, 1) ord 20 size 48 -> UNSAT 911.5s 
+orbit rep (0, 2) ord 10 size 12 -> UNSAT 492.9s 
+orbit rep (0, 4) ord 5 size 4 -> UNSAT 440.8s 
+orbit rep (0, 5) ord 4 size 12 -> UNSAT 1120.9s 
+orbit rep (0, 10) ord 2 size 3 -> UNSAT 46.7s 
+RESULT UNSAT (no tiny-free sequence of length 26)

@@ -1,0 +1,7 @@
+C_4+C_12 L=18 |Aut|=192 sym=2 #max-element-cases=5
+plain DFS: UNSAT nodes=20178519 t=7.2s
+RESULT UNSAT
+
+real	0m7.172s
+user	0m7.146s
+sys	0m0.010s

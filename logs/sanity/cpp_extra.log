@@ -1,0 +1,50 @@
+max element (2,10) ord 6 : UNSAT  nodes=47636  t=0.6s
+max element (2,11) ord 12 : UNSAT  nodes=59569  t=0.6s
+RESULT UNSAT
+max element (0,4) ord 3 : UNSAT  nodes=37576  t=0.1s
+max element (0,6) ord 2 : UNSAT  nodes=5892  t=0.1s
+RESULT UNSAT
+C_3+C_12 L=16 |Aut|=96 sym=2 #max-element-cases=5
+plain DFS: UNSAT nodes=1291660 t=0.4s
+RESULT UNSAT
+max element (0,1) ord 12 : SAT  nodes=13  t=0.0s
+witness: (0,1)^11 (1,0)^2 (1,1)^2  length 15
+RESULT SAT
+max element (0,1) ord 12 : SAT  nodes=13  t=0.0s
+witness: (0,1)^11 (1,0)^2 (1,1)^2  length 15
+RESULT SAT
+plain DFS: SAT nodes=14 t=0.0s
+witness: (0,1)^11 (1,0)^2 (1,1)^2
+RESULT SAT
+cyclic C_2: L=n -> RESULT UNSAT ; L=n-1 -> RESULT SAT
+cyclic C_3: L=n -> RESULT UNSAT ; L=n-1 -> RESULT SAT
+cyclic C_4: L=n -> RESULT UNSAT ; L=n-1 -> RESULT SAT
+cyclic C_5: L=n -> RESULT UNSAT ; L=n-1 -> RESULT SAT
+cyclic C_6: L=n -> RESULT UNSAT ; L=n-1 -> RESULT SAT
+cyclic C_7: L=n -> RESULT UNSAT ; L=n-1 -> RESULT SAT
+cyclic C_8: L=n -> RESULT UNSAT ; L=n-1 -> RESULT SAT
+cyclic C_9: L=n -> RESULT UNSAT ; L=n-1 -> RESULT SAT
+cyclic C_10: L=n -> RESULT UNSAT ; L=n-1 -> RESULT SAT
+cyclic C_11: L=n -> RESULT UNSAT ; L=n-1 -> RESULT SAT
+cyclic C_12: L=n -> RESULT UNSAT ; L=n-1 -> RESULT SAT
+cyclic C_13: L=n -> RESULT UNSAT ; L=n-1 -> RESULT SAT
+cyclic C_14: L=n -> RESULT UNSAT ; L=n-1 -> RESULT SAT
+cyclic C_15: L=n -> RESULT UNSAT ; L=n-1 -> RESULT SAT
+cyclic C_16: L=n -> RESULT UNSAT ; L=n-1 -> RESULT SAT
+cyclic C_17: L=n -> RESULT UNSAT ; L=n-1 -> RESULT SAT
+cyclic C_18: L=n -> RESULT UNSAT ; L=n-1 -> RESULT SAT
+cyclic C_19: L=n -> RESULT UNSAT ; L=n-1 -> RESULT SAT
+cyclic C_20: L=n -> RESULT UNSAT ; L=n-1 -> RESULT SAT
+cyclic C_21: L=n -> RESULT UNSAT ; L=n-1 -> RESULT SAT
+cyclic C_22: L=n -> RESULT UNSAT ; L=n-1 -> RESULT SAT
+cyclic C_23: L=n -> RESULT UNSAT ; L=n-1 -> RESULT SAT
+cyclic C_24: L=n -> RESULT UNSAT ; L=n-1 -> RESULT SAT
+== 2 6 8 plain: RESULT UNSAT / L-1: RESULT SAT ; sym1: RESULT UNSAT / L-1: RESULT SAT
+== 3 3 7 plain: RESULT UNSAT / L-1: RESULT SAT ; sym1: RESULT UNSAT / L-1: RESULT SAT
+== 3 6 10 plain: RESULT UNSAT / L-1: RESULT SAT ; sym1: RESULT UNSAT / L-1: RESULT SAT
+== 4 4 10 plain: RESULT UNSAT / L-1: RESULT SAT ; sym1: RESULT UNSAT / L-1: RESULT SAT
+== 2 8 10 plain: RESULT UNSAT / L-1: RESULT SAT ; sym1: RESULT UNSAT / L-1: RESULT SAT
+== 2 4 6 plain: RESULT UNSAT / L-1: RESULT SAT ; sym1: RESULT UNSAT / L-1: RESULT SAT
+== 2 2 4 plain: RESULT UNSAT / L-1: RESULT SAT ; sym1: RESULT UNSAT / L-1: RESULT SAT
+== 2 10 12 plain: RESULT UNSAT / L-1: RESULT SAT ; sym1: RESULT UNSAT / L-1: RESULT SAT
+== 4 8 14 plain: RESULT UNSAT / L-1: RESULT SAT ; sym1: RESULT UNSAT / L-1: RESULT SAT

@@ -1,0 +1,6 @@
+2 6 8: RESULT UNSAT (no tiny-free sequence of length 8) | L-1: RESULT SAT (tiny-free sequence of length >= 7 exists)
+3 3 7: RESULT UNSAT (no tiny-free sequence of length 7) | L-1: RESULT SAT (tiny-free sequence of length >= 6 exists)
+3 6 10: RESULT UNSAT (no tiny-free sequence of length 10) | L-1: RESULT SAT (tiny-free sequence of length >= 9 exists)
+4 4 10: RESULT UNSAT (no tiny-free sequence of length 10) | L-1: RESULT SAT (tiny-free sequence of length >= 9 exists)
+2 8 10: RESULT UNSAT (no tiny-free sequence of length 10) | L-1: RESULT SAT (tiny-free sequence of length >= 9 exists)
+3 12 16: RESULT UNSAT (no tiny-free sequence of length 16) | L-1: RESULT SAT (tiny-free sequence of length >= 15 exists)

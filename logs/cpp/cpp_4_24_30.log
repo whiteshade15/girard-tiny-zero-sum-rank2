@@ -1,0 +1,13 @@
+C_4+C_24 L=30 |Aut|=256 sym=1 #max-element-cases=11
+max element (0,1) ord 24 : UNSAT  nodes=211458637  t=168.0s
+max element (0,2) ord 12 : UNSAT  nodes=162362883  t=312.8s
+max element (0,3) ord 8 : UNSAT  nodes=180033843  t=474.0s
+max element (0,4) ord 6 : UNSAT  nodes=132517394  t=598.1s
+max element (0,6) ord 4 : UNSAT  nodes=152462842  t=733.4s
+max element (0,8) ord 3 : UNSAT  nodes=135780596  t=864.0s
+max element (0,12) ord 2 : UNSAT  nodes=33403474  t=903.2s
+max element (1,0) ord 4 : UNSAT  nodes=185692076  t=1096.0s
+max element (1,2) ord 12 : UNSAT  nodes=157784790  t=1254.5s
+max element (2,0) ord 2 : UNSAT  nodes=37217790  t=1296.1s
+max element (2,4) ord 6 : UNSAT  nodes=163125003  t=1456.2s
+RESULT UNSAT
